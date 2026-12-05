@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Amina Bajrektarević",
+    "index": "IB101",
+    "year": 2,
+    "photoUrl": "https://raw.githubusercontent.com/NejlaKavazovic/rmas-api/main/api/img/amina.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Amir Imširović",
+    "index": "IB102",
+    "year": 2,
+    "photoUrl": "https://raw.githubusercontent.com/NejlaKavazovic/rmas-api/main/api/img/amir.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Faris Ćosić",
+    "index": "IB103",
+    "year": 2,
+    "photoUrl": "https://raw.githubusercontent.com/NejlaKavazovic/rmas-api/main/api/img/faris.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Hedija Šišić",
+    "index": "IB104",
+    "year": 2,
+    "photoUrl": "https://raw.githubusercontent.com/NejlaKavazovic/rmas-api/main/api/img/hedija.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Selma Lugavić",
+    "index": "IB105",
+    "year": 2,
+    "photoUrl": "https://raw.githubusercontent.com/NejlaKavazovic/rmas-api/main/api/img/selma.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Elma Đonlić",
+    "index": "IB106",
+    "year": 2,
+    "photoUrl": "https://raw.githubusercontent.com/NejlaKavazovic/rmas-api/main/api/img/elma.jpg"
+  }
+]
