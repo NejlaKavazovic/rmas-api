@@ -1,0 +1,4 @@
+[
+  {"id": "one", "name": "Amina Bajrektarević", "index": "IB101", "year": 2, "photoUrl": "https://raw.githubusercontent.com/NejlaKavazovic/rmas-api/main/api/img/amina.jpg"},
+  {"id": 2, "name": "Amir Imširović", "index": "IB102", "year": 2, "photoUrl": "https://raw.githubusercontent.com/NejlaKavazovic/rmas-api/main/api/img/amir.jpg"}
+]
